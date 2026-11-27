@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+secrets/
+tokens/
+credentials*.json
+client_secret*.json
+build/

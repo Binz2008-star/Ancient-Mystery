@@ -1,0 +1,19 @@
+{
+  "episode": "EP001",
+  "title": "The Ancient Mystery Older Than the Pyramids",
+  "source": "https://whc.unesco.org/en/list/1572/",
+  "video": "BeyondTheForgotten_EP01.mp4",
+  "status": "pilot_not_published",
+  "files": [
+    {
+      "path": "BeyondTheForgotten_EP01.mp4",
+      "sha256": "06fcf8525b4c624e4b76f268d9479582efda22657111b3ad26f964fc0469e934",
+      "bytes": 12932709
+    },
+    {
+      "path": "BeyondTheForgotten_EP01_Cover.jpg",
+      "sha256": "727e1954e4ff602cb858269e6bbecf1585f25d5f9aca07d92778c61bdb8ec5ed",
+      "bytes": 173718
+    }
+  ]
+}
